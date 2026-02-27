@@ -1,0 +1,6 @@
+{
+  "name": "pandadoc",
+  "description": "PandaDoc API integration toolkit — scaffold integrations, generate document creation code, set up webhooks, manage templates, and debug API issues",
+  "version": "1.0.0",
+  "author": "eliBenven"
+}
